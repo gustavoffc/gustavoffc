@@ -39,6 +39,7 @@ and has personal data removed.
 | 2–3 | Análisis y Diseño de Sistemas | [squatgym-analisis-y-diseno](https://github.com/gustavoffc/squatgym-analisis-y-diseno) |
 | 3 | Complejidad y Técnicas de Diseño de Algoritmos | [rescate-minerales-algoritmos](https://github.com/gustavoffc/rescate-minerales-algoritmos) |
 | 3 | Desarrollo de Software | [desarrollo-de-software-2026](https://github.com/gustavoffc/desarrollo-de-software-2026) |
+| 1–3 | Physics, Logic, OS labs, Engineering & Society, notes | [material-de-estudio-utn](https://github.com/gustavoffc/material-de-estudio-utn) |
 
 ### Tools I use
 
