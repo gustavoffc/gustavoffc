@@ -2,10 +2,10 @@
   <title id="t">Gustavo Fernández Calvi</title>
   <desc id="d">Backend developer, Information Systems Engineering student at UTN FRRe</desc>
   <rect width="900" height="220" rx="14" fill="#1f2933"/>
-  <text x="40" y="92" font-family="Barlow Semi Condensed, Arial Narrow, Helvetica, sans-serif" font-size="58" font-weight="700" fill="#eef2f6">Gustavo Fernández Calvi</text>
-  <text x="42" y="132" font-family="Barlow, Helvetica, Arial, sans-serif" font-size="22" fill="#a9b4c2">Backend developer · Information Systems Engineering @ UTN FRRe</text>
-  <text x="42" y="168" font-family="Barlow, Helvetica, Arial, sans-serif" font-size="17" fill="#a9b4c2">Java · Spring Boot · Python · PostgreSQL · Docker</text>
-  <g transform="translate(700 36)">
+  <text x="40" y="92" font-family="Barlow Semi Condensed, Arial Narrow, Helvetica, sans-serif" font-size="54" font-weight="700" fill="#eef2f6">Gustavo Fernández Calvi</text>
+  <text x="42" y="132" font-family="Barlow, Helvetica, Arial, sans-serif" font-size="18" fill="#a9b4c2">Backend developer · Information Systems Engineering, UTN FRRe</text>
+  <text x="42" y="168" font-family="Barlow, Helvetica, Arial, sans-serif" font-size="16" fill="#a9b4c2">Java · Spring Boot · Python · PostgreSQL · Docker</text>
+  <g transform="translate(712 36)">
     <rect width="168" height="150" rx="10" fill="#2b3743" stroke="#47566a"/>
     <g fill="#47566a"><rect x="26" y="20" width="4" height="110" rx="2"/><rect x="66" y="20" width="4" height="110" rx="2"/><rect x="106" y="20" width="4" height="110" rx="2"/><rect x="146" y="20" width="4" height="110" rx="2"/></g>
     <rect x="12" y="38" width="32" height="14" rx="3" fill="#2f6bd8"/>
