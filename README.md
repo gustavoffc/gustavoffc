@@ -18,6 +18,7 @@ hexagonal architecture in Java and Spring Boot, and data work in Python and Post
 
 | Project | What it is | Stack |
 |---|---|---|
+| [**UTN AED IDE**](https://github.com/gustavoffc/utn-aed-ide) · [live](https://gustavoffc.github.io/utn-aed-ide/) | A web IDE I built for my classmates to practice the course pseudocode: interpreter, step-by-step debugger, Excel files and linked lists on a simulated heap | JavaScript · Python |
 | [**M3 · Drivers & vehicles**](https://github.com/gustavoffc/desarrollo-de-software-2026) | My user story in a course-wide microservices mobility platform: driver work eligibility, with a hexagonal domain and 31 tests | Java 21 · Spring Boot · PostgreSQL · Docker |
 | [**Mineral rescue**](https://github.com/gustavoffc/rescate-minerales-algoritmos) | One optimization problem solved with greedy, backtracking and dynamic programming, with tests checking the exact methods agree | Python · pytest |
 | [**Memory & CPU simulator**](https://github.com/gustavoffc/simulador-memoria-srtf) | Fixed partitions with Best-Fit and preemptive SRTF, invariants checked on every tick | Python · pytest |
@@ -32,7 +33,7 @@ and has personal data removed.
 
 | Year | Subject | Repository |
 |:---:|---|---|
-| 1 | Algoritmos y Estructuras de Datos | [algoritmos-y-estructuras-de-datos](https://github.com/gustavoffc/algoritmos-y-estructuras-de-datos) |
+| 1 | Algoritmos y Estructuras de Datos | [algoritmos-y-estructuras-de-datos](https://github.com/gustavoffc/algoritmos-y-estructuras-de-datos) · [utn-aed-ide](https://github.com/gustavoffc/utn-aed-ide) |
 | 2 | Sintaxis y Semántica de los Lenguajes | [tpi-ssl-2025](https://github.com/gustavoffc/tpi-ssl-2025) |
 | 2 | Sistemas Operativos | [simulador-memoria-srtf](https://github.com/gustavoffc/simulador-memoria-srtf) |
 | 2 | Paradigmas de Programación | [paradigmas-de-programacion](https://github.com/gustavoffc/paradigmas-de-programacion) |
